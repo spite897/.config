@@ -16,6 +16,18 @@ autocmd Filetype markdown inoremap ,3 ###<Space><Enter><++><Esc>kA
 autocmd Filetype markdown inoremap ,4 ####<Space><Enter><++><Esc>kA
 autocmd Filetype markdown inoremap ,l - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -<Enter>
 autocmd Filetype markdown inoremap ,w -----------------------------------------------------------------------------<Enter>
+"autocmd Filetype markdown noremap ,mb t a**<Esc>Bi**<Esc>
+"autocmd Filetype markdown noremap ,ms ~~~~ <++><Esc>F~hi
+"autocmd Filetype markdown noremap ,mi ** <++><Esc>F*i
+"autocmd Filetype markdown noremap ,md `` <++><Esc>F`i
+"autocmd Filetype markdown noremap ,mc ```<Enter><++><Enter>```<Enter><Enter><++><Esc>4kA
+"autocmd Filetype markdown noremap ,mh ====<Space><++><Esc>F=hi
+"autocmd Filetype markdown noremap ,mp ![](<++>)<++><Esc>F[a
+"autocmd Filetype markdown noremap ,ma [](<++>)<++><Esc>F[a
+"autocmd Filetype markdown noremap ,m1 #<Space><Enter><++><Esc>kA
+"autocmd Filetype markdown noremap ,m2 ##<Space><Enter><++><Esc>kA
+"autocmd Filetype markdown noremap ,m3 ###<Space><Enter><++><Esc>kA
+"autocmd Filetype markdown noremap ,m4 ####<Space><Enter><++><Esc>kA
 noremap <S-m> :MarkdownPreview<CR>
 
 " FZF
