@@ -1,10 +1,10 @@
 *
 
 
-!/yazi
-!/zsh
-!/vim
-!/nvim
-!/evremap
-!/tmux
-!/kitty
+!/yazi/*
+!/zsh/*
+!/vim/*
+!/nvim/*
+!/evremap/*
+!/tmux/*
+!/kitty/*
