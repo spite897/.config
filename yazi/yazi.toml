@@ -11,12 +11,12 @@ sort_by        = "alphabetical"
 # opt : none, mtime, btime, extension, alphabetical, natural, size, random
 sort_sensitive = false
 # 大小写敏感
-sort_reverse 	 = false
+sort_reverse   = false
 sort_dir_first = true
 sort_translit  = false
 linemode       = "none"
 # 显示信息
-show_hidden    = false
+show_hidden    = true
 show_symlink   = true
 scrolloff      = 5
 # 上下翻动的阈值
