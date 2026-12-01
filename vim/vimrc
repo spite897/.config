@@ -87,5 +87,6 @@ set incsearch
 set relativenumber
 let width=77
 
+noremap \t :set noexpandtab<CR>
 
 "echo -ne '\e[1 q' 

@@ -1,6 +1,8 @@
 -- owned by spite897
 -- require("full-border"):setup({ type = ui.Border.PLAIN }) -- Available values: ui.Border.PLAIN, ui.Border.ROUNDED -- require("yaziline"):setup()
 
+
+
 require("smart-enter"):setup {
     open_multi = false,
 }
@@ -10,6 +12,8 @@ th.git = {}
 -- th.git.deleted_sign = "D"
 
 require("git"):setup()
+
+
 
 -- ======== EVERYTHING about yaziline  ========
 --[[
@@ -34,6 +38,8 @@ Status:children_add(function()
 	}
 end, 500, Status.RIGHT)
 --]]
+
+
 
 -- ======== EVERYTHING about yamb  ========
 ---[[
@@ -61,6 +67,9 @@ require("yamb"):setup {
   path = (os.getenv("HOME") .. "/.config/yazi/bookmark"),
 }
 --]]
+
+
+
 
 -- ======== EVERYTHING about eza-preview  ========
 --[[
@@ -91,6 +100,9 @@ require("eza-preview"):setup({
   git_status = false
 })
 --]]
+
+
+
 
 -- ======== EVERYTHING about yatline ========
 ---[[

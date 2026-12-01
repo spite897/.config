@@ -1,0 +1,66 @@
+#command
+n    forw-line
+e    back-line
+N    forw-scroll
+E    back-scroll
+
+## \40 refer to space
+\40     forw-screen
+\e\40   back-screen
+
+g    goto-line
+G    goto-end
+
+\t   status
+
+r    repaint-flush
+u    undo-hilite
+
+\%   forw-bracket
+\e\%   back-bracket
+
+\/   forw-search
+\?   back-search
+k    repeat-search
+K    reverse-search
+
+&    filter
+\e\e filter \15
+
+m    set-mark
+\`   goto-mark
+
+## exit status
+Q    quit
+
+\- toggle-option
+\_ display-option
+
+## edit file
+v    visual
+
+\!   shell
+\#  pshell
+
+h   help
+
+## ||
+## - |X      : pipe from cursor to mark X to shell
+## - ||XY    : pipe from mark X to mark Y to shell
+
+##\kL  prev-file
+##\kR  next-file
+## forw-newline
+## forw-forever
+## forw-until-hilite
+## percent
+## left-scroll
+## osc8-forw-search
+## next-tag
+
+#line-edit
+
+\t  forw-complete
+
+## ignore default key bindings
+#stop
